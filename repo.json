@@ -1,7 +1,8 @@
+
 {
   "name": "VitaCloud Test Repository",
   "description": "Synthetic metadata only. No executable plugins or media URLs.",
-  "manifestVersion": 1,
+  "manifestVersion": 2,
   "pluginLists": [
     "https://raw.githubusercontent.com/Fleshblue/VitaCloud-TestRepo/main/plugins-a.json",
     "https://raw.githubusercontent.com/Fleshblue/VitaCloud-TestRepo/main/plugins-b.json"
