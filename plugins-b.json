@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Demo EN 02",
+    "internalName": "fixture_en_02",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "language": "en-US"
+  },
+  {
+    "name": "Demo FR 03",
+    "internalName": "fixture_fr_03",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "language": "fr"
+  },
+  {
+    "name": "Demo EN 03",
+    "internalName": "fixture_en_03",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "language": "en"
+  },
+  {
+    "name": "Demo Other 01",
+    "internalName": "fixture_other_01",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "language": "de"
+  }
+]
