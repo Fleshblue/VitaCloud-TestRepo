@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Demo FR 04",
+    "internalName": "fixture_fr_04",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "language": "fr"
+  },
+  {
+    "name": "Demo EN 04",
+    "internalName": "fixture_en_04",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "language": "en"
+  }
+]
