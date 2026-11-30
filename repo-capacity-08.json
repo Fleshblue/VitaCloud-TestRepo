@@ -1,0 +1,8 @@
+{
+  "name": "VitaCloud Capacity Test 08",
+  "description": "Synthetic metadata only. No executable plugins or media URLs.",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Fleshblue/VitaCloud-TestRepo/main/plugins-a.json"
+  ]
+}
