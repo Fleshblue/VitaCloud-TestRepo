@@ -4,7 +4,7 @@
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/Fleshblue/VitaCloud-TestRepo/main/plugins-a.json",
-    "https://raw.githubusercontent.com/Fleshblue/VitaCloud-TestRepo/main/plugins-b-alt.json",
+    "https://raw.githubusercontent.com/Fleshblue/VitaCloud-TestRepo/main/plugins-b.json",
     "https://raw.githubusercontent.com/Fleshblue/VitaCloud-TestRepo/main/plugins-c.json",
     "https://raw.githubusercontent.com/Fleshblue/VitaCloud-TestRepo/main/plugins-d.json"
   ]
